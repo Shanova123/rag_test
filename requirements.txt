@@ -1,0 +1,4 @@
+pinecone[grpc]
+google-genai
+python-dotenv
+pypdf
